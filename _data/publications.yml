@@ -1,0 +1,46 @@
+- venue: "SIGMOD '27"
+  title: "Efficient Dialect-Agnostic SQL Equivalence Refutation"
+  authors: "<strong>Junwen An</strong>, Manuel Rigger."
+  links:
+    - label: "Paper"
+      url: "https://arxiv.org/pdf/2610.22442"
+    - label: "Code"
+      url: "https://github.com/wanteatfruit/SQLWitness"
+
+- venue: "ACL '26"
+  note: "Main Conference"
+  title: "SecureAgentBench: Evaluating Secure Coding Capabilities of Code Agents with Realistic Vulnerability Scenarios"
+  authors: "Junkai Chen, Huihui Huang, Yunbo Lyu, <strong>Junwen An</strong>, Jieke Shi, Chengran Yang, Ting Zhang, Haoye Tian, Yikun Li, Zhenhao Li, Xin Zhou, Xing Hu, David Lo."
+  links:
+    - label: "Paper"
+      url: "https://arxiv.org/pdf/2509.22097"
+    - label: "Code"
+      url: "https://github.com/iCSawyer/SecureVibeBench"
+    - label: "Dataset"
+      url: "https://huggingface.co/datasets/iCSawyer/SecureVibeBench"
+
+- venue: "SIGMOD '26"
+  title: "Dialect-Agnostic SQL Parsing via LLM-Based Segmentation"
+  authors: "<strong>Junwen An</strong>, Kabilan Mahathevan, Manuel Rigger."
+  links:
+    - label: "Paper"
+      url: "https://arxiv.org/pdf/2603.16155"
+    - label: "Code"
+      url: "https://github.com/wanteatfruit/SQLFlex"
+
+- venue: "ICSE '24"
+  title: "BinaryAI: Binary Software Composition Analysis via Intelligent Binary Source Code Matching"
+  authors: "Ling Jiang, <strong>Junwen An</strong>, Huihui Huang, Qiyi Tang, Sen Nie, Shi Wu, Yuqun Zhang."
+  links:
+    - label: "Paper"
+      url: "/files/24binary.pdf"
+
+- venue: "ICSE '24"
+  note: "Demo"
+  title: "CodeGRITS: A Research Toolkit for Developer Behavior and Eye Tracking in IDE"
+  authors: "Ningzhi Tang*, <strong>Junwen An*</strong>, Meng Chen, Aakash Bansal, Yu Huang, Collin McMillan, and Toby Jia-Jun Li."
+  links:
+    - label: "Paper"
+      url: "/files/24codegrits.pdf"
+    - label: "Website"
+      url: "https://codegrits.github.io/CodeGRITS/"

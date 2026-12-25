@@ -1,23 +1,48 @@
 {% include base_path %}
 
-<div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
-          {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-              {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
-          {% endfor %}
-        </ul>
-        <ul class="hidden-links hidden"></ul>
+{% assign is_home = false %}
+{% if page.url == '/' or page.url == '/index.html' %}
+  {% assign is_home = true %}
+{% endif %}
+
+<header class="nycta-masthead">
+  <div class="nycta-shell">
+    <div class="nycta-masthead__bar">
+      <nav class="nycta-nav" aria-label="Primary">
+        <a
+          class="nycta-nav__link{% if is_home %} nycta-nav__link--active{% endif %}"
+          href="{{ base_path }}/"
+          {% if is_home %}aria-current="page"{% endif %}
+        >
+          About
+        </a>
+        <a
+          class="nycta-nav__link{% if page.url == '/publications/' %} nycta-nav__link--active{% endif %}"
+          href="{% if is_home %}#publications{% else %}{{ base_path }}/publications/{% endif %}"
+          {% if page.url == '/publications/' %}aria-current="page"{% endif %}
+        >
+          Publications
+        </a>
+        <a
+          class="nycta-nav__link"
+          href="{% if is_home %}#news{% else %}{{ base_path }}/#news{% endif %}"
+        >
+          News
+        </a>
       </nav>
+
+      <a
+        class="nycta-plate-link"
+        href="https://atelsewhere.vercel.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span>Elsewhere</span>
+        <svg viewBox="0 0 16 16" class="nycta-arrow-ne" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true">
+          <path d="M3.5 12.5L12.5 3.5" />
+          <path d="M5.5 3.5h7v7" />
+        </svg>
+      </a>
     </div>
   </div>
-</div>
+</header>
