@@ -472,18 +472,19 @@ button:focus-visible {
   flex-direction: column;
   align-items: flex-start;
   gap: 5px;
-  padding-top: 2px;
+  padding-top: 0;
 }
 
 .nycta-venue-plate {
   display: inline-block;
   background-color: var(--fg);
   color: var(--bg);
-  padding: 4px 10px;
-  font-size: 0.8125rem;
+  padding: 3px 10px;
+  font-size: 1rem;
   font-weight: 700;
-  letter-spacing: 0.01em;
-  line-height: 1.25;
+  letter-spacing: 0.005em;
+  line-height: 1.2;
+  white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
 
